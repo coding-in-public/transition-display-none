@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Display Transition (Dialog)</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main>
+      <button class="btn" command="show-modal" commandfor="dialog-1">
+        Open me
+      </button>
+      <dialog id="dialog-1" class="modal">
+        <div class="modal-content">
+          <h2>Dialog</h2>
+          <p>
+            This is a native modal dialog. It can contain any content you
+            want, including text, images, and other elements.
+          </p>
+          <button command="close" commandfor="dialog-1" class="btn">
+            Close
+          </button>
+        </div>
+      </dialog>
+    </main>
+  </body>
+</html>
